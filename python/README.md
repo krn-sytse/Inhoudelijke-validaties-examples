@@ -16,9 +16,19 @@ This project serves as a very basic example of how NLCS++ validations can be per
     source .venv/bin/activate
     ```
 3. Install the required packages: `pip install -r requirements.txt`
-4. Download the validation software: `../scripts/install-dist.sh`
+4. Download the validation software: `../scripts/fetch_latest_release.sh`
 
 ### Executing validations
 
 * Run `python main.py ../nlcs-example.xml`
 * The NLCS++ validation report should generate at `../nlcs-example.svrl.xml`
+
+```sh
+# Validate the passing NLCS++ sample file
+python main.py ../passing.xml
+
+# Failing the failing NLCS++ sample file
+python main.py ../failing.xml
+```
+
+The NLCS++ validation reports should generate at `passing_python.svrl.xml`/`failing_python.svrl.xml`.

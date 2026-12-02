@@ -6,9 +6,16 @@ This project serves as a very basic example of how NLCS++ validations can be per
 
 ### Installing
 
-1. Run `sh install.sh` to install the JARs and latest NLCS++ validation release
+1. Run `./install.sh` to install the JARs and latest NLCS++ validation release
 
 ### Executing validations
 
-* Run `java -jar saxon-he.jar -xsl:dist/src/base/v12.xsl -s:../nlcs-example.xml -o:nlcs-example.svrl.xml`
-* The NLCS++ validation report should generate at `nlcs-example.svrl.xml`
+```sh
+# Validate the passing NLCS++ sample file
+java -jar saxon-he.jar -xsl:dist/v12.1/rules/transpiled_phases/main_scope_checks.xsl -s:../passing.xml -o:../passing_java.svrl.xml
+
+# Failing the failing NLCS++ sample file
+java -jar saxon-he.jar -xsl:dist/v12.1/rules/transpiled_phases/main_scope_checks.xsl -s:../failing.xml -o:../failing_java.svrl.xml
+```
+
+The NLCS++ validation reports should generate at `passing_java.svrl.xml`/`failing_java.svrl.xml`.

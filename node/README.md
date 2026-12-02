@@ -11,5 +11,12 @@ This project serves as a very basic example of how NLCS++ validations can be per
 
 ### Executing validations
 
-* Run `npm run validate -- xml=../nlcs-example.xml`
-* The NLCS++ validation report should generate at `nlcs-example.svrl.xml`
+```sh
+# Validate the passing NLCS++ sample file
+npm run validate -- xml=../passing.xml
+
+# Failing the failing NLCS++ sample file
+npm run validate -- xml=../failing.xml
+```
+
+The NLCS++ validation reports should generate at `passing_node.svrl.xml`/`failing_node.svrl.xml`.

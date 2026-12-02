@@ -3,7 +3,8 @@
                xmlns:gml="http://www.opengis.net/gml/3.2"
                xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
                xsi:schemaLocation="NS_NLCSnetbeheer https://schemas.mijnaansluiting.nl/V12.1/NLCS_NetbeheerEnexisV12.1Import_Keuzelijst.xsd"
-               xmlns="NS_NLCSnetbeheer">
+               xmlns="NS_NLCSnetbeheer"
+               VersieNummer="v12.1">
     <AprojectReferentie>
         <ID>A</ID>
         <Projectnummer>1</Projectnummer>

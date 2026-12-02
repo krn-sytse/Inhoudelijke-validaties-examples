@@ -7,8 +7,8 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "postinstall": "../scripts/install-dist.sh",
-    "transpile": "npx xslt3-he -t -xsl:dist/src/base/v12.xsl -export:dist/src/base/v12.sef.json -nogo",
+    "postinstall": "../scripts/fetch_latest_release.sh",
+    "transpile": "npx xslt3-he -t -xsl:dist/v12.1/rules/transpiled_phases/main_scope_checks.xsl -export:dist/v12.1/rules/transpiled_phases/main_scope_checks.sef.json -nogo",
     "validate": "node index.js"
   },
   "dependencies": {

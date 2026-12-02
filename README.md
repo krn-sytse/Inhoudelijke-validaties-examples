@@ -8,9 +8,9 @@ This repository serves as a collection of example implementations of [NLCS++ inh
 
 Each example directory includes its own README file with instruction to install and run the validation software.
 
-## NLCS++ example
+## NLCS++ examples
 
-[nlcs-example.xml](./nlcs-example.xml) is used as a sample file across all validation implementations, which should return a valid passing report. It includes the following:
+Two sample files are used as across all validation implementations: `passing.xml` and `failing.xml`, respectively passing and failing the validation. They both include the following:
 
 - Project area A
 - Cables B and C
@@ -19,4 +19,12 @@ Each example directory includes its own README file with instruction to install 
 - Station F
 - Protection pipe G covering a section of cable B
 
-![nlcs-example.svg](./nlcs-example.svg)
+Visualisations of the these files can be found below.
+
+### Passing 
+
+![passing.svg](./passing.svg)
+
+### Failing
+
+![failing.svg](./failing.svg)
