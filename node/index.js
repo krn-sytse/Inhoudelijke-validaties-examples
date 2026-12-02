@@ -23,7 +23,7 @@ SaxonJS.transform({
     destination: "serialized"
 }, "async").then((output) => {
     const svrlContent = output.principalResult
-    const svrlFile = xmlFile.split("/").at(-1).replace(".xml", ".svrl.xml")
+    const svrlFile = "../" + xmlFile.split("/").at(-1).replace(".xml", "_node.svrl.xml")
     fs.writeFile(svrlFile, svrlContent, err => {
         if (err) {
             console.error(err)
