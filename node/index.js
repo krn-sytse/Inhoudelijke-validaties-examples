@@ -10,7 +10,7 @@ if (!xmlFile) {
     process.exit(1)
 }
 
-const sefFile = "dist/src/base/v12.sef.json"
+const sefFile = "dist/v12.1/rules/transpiled_phases/main_scope_checks.sef.json"
 
 if (!fs.existsSync(sefFile)) {
     console.error("The validation XSL had not yet been transpiled, please run the following command:\n\n\tnpm run transpile\n")
@@ -23,7 +23,7 @@ SaxonJS.transform({
     destination: "serialized"
 }, "async").then((output) => {
     const svrlContent = output.principalResult
-    const svrlFile = xmlFile.split("/").at(-1).replace(".xml", ".svrl.xml")
+    const svrlFile = "../" + xmlFile.split("/").at(-1).replace(".xml", "_node.svrl.xml")
     fs.writeFile(svrlFile, svrlContent, err => {
         if (err) {
             console.error(err)
